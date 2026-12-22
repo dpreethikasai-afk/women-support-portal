@@ -1,7 +1,7 @@
 import "./Resources.css";
 import { useEffect, useState } from "react";
 
-const API_URL = "http://localhost:5001/api/resources";
+const API_URL = "https://women-support-portal-x9c8.onrender.com/api/resources";
 
 function Resources() {
     const [resources, setResources] = useState([]);
